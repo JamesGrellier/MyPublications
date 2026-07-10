@@ -1,0 +1,41 @@
+body {
+  background-color: white;
+}
+
+h1 {
+  font-family: Constantia;
+  font-size: 28px;
+  color: white;
+  background-color: rgb(84,141,242)
+}
+
+h2 {
+  font-family: Calibri;
+  font-size: 22px;
+  font-style: italic;
+  background-color: rgb(220,231,252)
+}
+
+p {
+  font-family: Calibri;
+  font-size: 20px;
+}
+
+table {
+  font-family: Calibri;
+  font-size: 16px;
+}
+
+th, td {
+padding-left: 30px
+}
+
+th {
+  font-size: 20px
+}
+
+a {
+  font-size: 14px;
+  font-weight: bold;
+  color: rgb(84,141,242)
+}
